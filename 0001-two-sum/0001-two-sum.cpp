@@ -4,7 +4,6 @@ public:
     {
         int n = nums.size();
 
-        vector<int> answer(2);
         int i;
         for (i = 0; i < n; i++)
         {
@@ -13,13 +12,11 @@ public:
             {
                 if (nums[i] + nums[j] == target)
                 {
-                    answer[0] = i;
-                    answer[1] = j;
-                    break;
+                    return {i, j};
                 }
             }
         }
 
-        return answer;
+        return {};
     }
 };
