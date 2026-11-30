@@ -4,6 +4,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0001-two-sum) |
 | [0389-find-the-difference](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -42,6 +43,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
