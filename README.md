@@ -9,6 +9,7 @@
 | [0389-find-the-difference](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## String
 |  |
@@ -16,6 +17,7 @@
 | [0389-find-the-difference](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0434-number-of-segments-in-a-string) |
+| [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
@@ -86,6 +88,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -126,6 +129,7 @@
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0283-move-zeroes) |
+| [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
 ## Ternary Search
 |  |
 | ------- |
