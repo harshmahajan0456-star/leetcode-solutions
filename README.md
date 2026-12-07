@@ -78,6 +78,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0231-power-of-two) |
 ## Binary Search
 |  |
@@ -152,4 +153,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
