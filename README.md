@@ -18,6 +18,7 @@
 | [0412-fizz-buzz](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0434-number-of-segments-in-a-string) |
 | [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [0796-rotate-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0796-rotate-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -157,4 +158,8 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
