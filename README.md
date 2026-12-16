@@ -55,6 +55,7 @@
 | [0001-two-sum](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0053-maximum-subarray](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -149,6 +150,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
@@ -186,4 +188,8 @@
 |  |
 | ------- |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2444-count-subarrays-with-fixed-bounds) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
