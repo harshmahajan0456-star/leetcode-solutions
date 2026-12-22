@@ -20,6 +20,7 @@
 | [0412-fizz-buzz](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0434-number-of-segments-in-a-string) |
+| [0551-student-attendance-record-i](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0551-student-attendance-record-i) |
 | [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0796-rotate-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
