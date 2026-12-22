@@ -37,6 +37,7 @@
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [0658-find-k-closest-elements](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 ## Math
 |  |
 | ------- |
@@ -67,6 +68,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0658-find-k-closest-elements](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -98,6 +100,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0658-find-k-closest-elements](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -114,6 +117,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0658-find-k-closest-elements](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -163,6 +167,7 @@
 | [0011-container-with-most-water](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0283-move-zeroes](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [0658-find-k-closest-elements](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Ternary Search
 |  |
@@ -197,4 +202,8 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0053-maximum-subarray) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0658-find-k-closest-elements](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 <!---LeetCode Topics End-->
