@@ -13,11 +13,7 @@ public:
             {
                 start++;
             }
-            else if (abs(arr[start] - x) == abs(arr[end] - x) && arr[start] > arr[end])
-            {
-                start++;
-            }
-
+        
             else
             {
                 end--;
