@@ -3,34 +3,40 @@ public:
     vector<int> findClosestElements(vector<int>& arr, int k, int x) 
     {
         int n = arr.size();
-
         vector<int> result;
 
-        int i;
-        for (i = 0; i < n - 1; i++)
+        int start = 0, end = n - 1;
+
+        while ((end - start) + 1 > k)
         {
-            int j;
-            for (j = 0; j < n - i - 1; j++)
+            if (abs(arr[start] - x) > abs(arr[end] - x))
             {
-                if (abs(arr[j] - x) > abs(arr[j + 1] - x))
-                {
-                    swap(arr[j+1], arr[j]);
-                }
-                else if (abs(arr[j] - x) == abs(arr[j + 1] - x) && arr[j] > arr[j + 1])
-                {
-                    swap(arr[j+1], arr[j]);
-                }
+                start++;
+            }
+            else if (abs(arr[start] - x) == abs(arr[end] - x) && arr[start] > arr[end])
+            {
+                start++;
+            }
+
+            else
+            {
+                end--;
             }
         }
 
-        for (i = 0; i < k; i++)
-        {
+    
+        int i;
+       for (i = start; i <= end; i++)
+       {
             result.push_back(arr[i]);
-        }
+       }
 
-        sort(result.begin(), result.end());
+       return result;
+
+
 
         return result;
+
 
     }
 };
