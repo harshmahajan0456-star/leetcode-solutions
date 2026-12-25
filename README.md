@@ -50,6 +50,7 @@
 | [0292-nim-game](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 ## Simulation
 |  |
 | ------- |
@@ -79,6 +80,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1652-defuse-the-bomb](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/1652-defuse-the-bomb) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2644-find-the-maximum-divisibility-score](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/2644-find-the-maximum-divisibility-score) |
 | [3206-alternating-groups-i](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/3206-alternating-groups-i) |
