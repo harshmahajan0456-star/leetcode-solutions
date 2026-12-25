@@ -98,6 +98,7 @@
 | ------- |
 | [0206-reverse-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -172,6 +173,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0234-palindrome-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
@@ -188,6 +190,7 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## String Matching
 |  |
@@ -213,4 +216,8 @@
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/harshmahajan0456-star/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
